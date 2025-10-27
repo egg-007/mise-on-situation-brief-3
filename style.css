@@ -1,0 +1,62 @@
+body{
+    padding: 0 1rem;
+}
+
+/* .titel{
+    display: flex;
+    justify-content: center;
+} */
+.titel h1{
+    display: flex;
+    justify-content: center;
+    font-weight: 400;
+    font-size: xx-large;
+    color: rgb(121, 121, 121);
+}
+.titel h2{
+    display: flex;
+    justify-content: center;
+    font-weight: 700;
+    font-size: xx-large;
+    color: rgb(0, 0, 0);
+}
+.titel p{
+    display: flex;
+    justify-content: center;
+    font-weight: 400;
+    font-size: large;
+    color: rgb(121, 121, 121);
+}
+
+@media (min-width : 768px){
+    
+    .card{
+        margin: 1rem;
+        padding: 1rem;
+    }
+}
+@media (min-width : 1040px){
+    
+    .card{
+        display: flex;
+        justify-content: space-between;
+        margin: 1rem;
+    }
+    .fcard{
+        display: flex;
+        justify-content: center;
+    }
+}
+
+.card1{
+    padding: 0 2rem;
+    margin: 3rem 0;
+    flex-direction: column;
+    border: 3rem black;
+    position: relative;
+}
+.card1img{
+    width: 4rem;
+    position: sticky;
+    left: 70rem;
+}
